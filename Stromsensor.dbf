@@ -1,0 +1,97 @@
+//******************************BUSMASTER Messages and signals Database ******************************//
+
+[DATABASE_VERSION] 1.3
+
+[PROTOCOL] CAN
+
+[BUSMASTER_VERSION] [3.2.2]
+
+[NUMBER_OF_MESSAGES] 8
+
+[START_MSG] IVT_Msg_Result_I,1313,6,7,0,S,IVT_Mod
+[START_SIGNALS] IVT_Result_I_System_Error,1,2,7,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_I_OCS,1,2,4,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_I_Measurement_Error,1,2,6,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_I_Channel_Error,1,2,5,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_ID_Result_I,8,1,0,U,255,0,0,0,1,,,Host
+[VALUE_DESCRIPTION] "Vt_Result_I",0
+[START_SIGNALS] IVT_MsgCount_Result_I,4,2,0,U,15,0,0,0,1,,,Host
+[START_SIGNALS] IVT_Result_I,32,6,0,I,2147483647,-2147483648,0,0,1,mA,,Host
+[END_MSG]
+
+[START_MSG] IVT_Msg_Result_U1,1314,6,7,0,S,IVT_Mod
+[START_SIGNALS] IVT_Result_U1_System_Error,1,2,7,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_U1_Measurement_Error,1,2,6,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_U1_Channel_Error,1,2,5,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_U1_OCS,1,2,4,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_ID_Result_U1,8,1,0,U,1,0,0,0,1,,,Host
+[VALUE_DESCRIPTION] "Vt_Result_U1",1
+[START_SIGNALS] IVT_Result_U1,32,6,0,I,2147483647,-2147483648,0,0,1,mV,,Host
+[START_SIGNALS] IVT_MsgCount_Result_U1,4,2,0,U,15,0,0,0,1,,,Host
+[END_MSG]
+
+[START_MSG] IVT_Msg_Result_U2,1315,6,7,0,S,IVT_Mod
+[START_SIGNALS] IVT_Result_U2_System_Error,1,2,7,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_U2_OCS,1,2,4,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_U2_Measurement_Error,1,2,6,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_U2_Channel_Error,1,2,5,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_ID_Result_U2,8,1,0,U,2,0,0,0,1,,,Host
+[VALUE_DESCRIPTION] "Vt_Result_U2",2
+[START_SIGNALS] IVT_MsgCount_Result_U2,4,2,0,U,15,0,0,0,1,,,Host
+[START_SIGNALS] IVT_Result_U2,32,6,0,I,2147483647,-2147483648,0,0,1,mV,,Host
+[END_MSG]
+
+[START_MSG] IVT_Msg_Result_U3,1316,6,7,0,S,IVT_Mod
+[START_SIGNALS] IVT_Result_U3_System_Error,1,2,7,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_U3_OCS,1,2,4,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_U3_Measurement_Error,1,2,6,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_U3_Channel_Error,1,2,5,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_ID_Result_U3,8,1,0,U,3,0,0,0,1,,,Host
+[VALUE_DESCRIPTION] "Vt_Result_U3",3
+[START_SIGNALS] IVT_Result_U3,32,6,0,I,2147483647,-2147483648,0,0,1,mV,,Host
+[START_SIGNALS] IVT_MsgCount_Result_U3,4,2,0,U,15,0,0,0,1,,,Host
+[END_MSG]
+
+[START_MSG] IVT_Msg_Result_T,1317,6,7,0,S,IVT_Mod
+[START_SIGNALS] IVT_Result_T_System_Error,1,2,7,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_T_OCS,1,2,4,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_T_Measurement_Error,1,2,6,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_T_Channel_Error,1,2,5,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_ID_Result_T,8,1,0,U,4,0,0,0,1,,,Host
+[VALUE_DESCRIPTION] "Vt_Result_T",4
+[START_SIGNALS] IVT_Result_T,32,6,0,I,32768,-32767,0,0,1,°C,,Host
+[START_SIGNALS] IVT_MsgCount_Result_T,4,2,0,U,15,0,0,0,1,,,Host
+[END_MSG]
+
+[START_MSG] IVT_Msg_Result_W,1318,6,7,0,S,IVT_Mod
+[START_SIGNALS] IVT_Result_W_System_Error,1,2,7,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_W_OCS,1,2,4,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_W_Measurement_Error,1,2,6,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_W_Channel_Error,1,2,5,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_W,32,6,0,I,2147483647,-2147483648,0,0,1,W,,Host
+[START_SIGNALS] IVT_MsgCount_Result_W,4,2,0,U,15,0,0,0,1,,,Host
+[START_SIGNALS] IVT_ID_Result_W,8,1,0,U,5,0,0,0,1,,,Host
+[VALUE_DESCRIPTION] "Vt_Result_W",5
+[END_MSG]
+
+[START_MSG] IVT_Msg_Result_As,1319,6,7,0,S,IVT_Mod
+[START_SIGNALS] IVT_Result_As_System_Error,1,2,7,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_As_OCS,1,2,4,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_As_Measurement_Error,1,2,6,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_As_Channel_Error,1,2,5,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_As,32,6,0,I,2147483647,-2147483648,0,0,1,As,,Host
+[START_SIGNALS] IVT_MsgCount_Result_As,4,2,0,U,15,0,0,0,1,,,Host
+[START_SIGNALS] IVT_ID_Result_As,8,1,0,U,6,0,0,0,1,,,Host
+[VALUE_DESCRIPTION] "Vt_Result_As",6
+[END_MSG]
+
+[START_MSG] IVT_Msg_Result_Wh,1320,6,7,0,S,IVT_Mod
+[START_SIGNALS] IVT_Result_Wh_System_Error,1,2,7,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_Wh_OCS,1,2,4,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_Wh_Measurement_Error,1,2,6,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_Wh_Channel_Error,1,2,5,B,1,0,0,0,1,,,
+[START_SIGNALS] IVT_Result_Wh,32,6,0,I,2147483647,-2147483648,0,0,1,Wh,,Host
+[START_SIGNALS] IVT_MsgCount_Result_Wh,4,2,0,U,15,0,0,0,1,,,Host
+[START_SIGNALS] IVT_ID_Result_Wh,8,1,0,U,7,0,0,0,1,,,Host
+[VALUE_DESCRIPTION] "Vt_Result_Wh",7
+[END_MSG]
